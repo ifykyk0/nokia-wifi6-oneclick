@@ -10,6 +10,9 @@ Request, watch the result, and clean up.
 > Use only on devices you own or are authorized to manage. This changes
 > radio configuration. Keep the Rollback button handy.
 
+Manual, step-by-step version of the same procedure (the long guide):
+[ifykyk0/nokia-wifi6-guide](https://github.com/ifykyk0/nokia-wifi6-guide).
+
 ---
 
 ## What it does
