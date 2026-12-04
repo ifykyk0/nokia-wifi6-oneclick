@@ -36,6 +36,7 @@ try {
     New-Item -ItemType Directory -Force -Path $src | Out-Null
     Copy-Item "README.md", "LICENSE", "wifi6_oneclick.py", "fake_acs.py", `
         "build_cfg_tar.py", "build.ps1" -Destination $src
+    Copy-Item "docs" -Destination $src -Recurse -Force
     Compress-Archive -Path $src -DestinationPath "release\wifi6-oneclick-src.zip" -Force
     Remove-Item -Recurse -Force $src
 

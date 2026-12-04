@@ -32,6 +32,25 @@ Build CFG tar -> start embedded ACS -> (optional) SSH reverse tunnel
 
 ---
 
+## Result
+
+Two mesh nodes before and after the same CFG-delta procedure this app
+automates, checked from an iPhone. Both went from **Wi-Fi 5
+(802.11ac)** to **Wi-Fi 6 (802.11ax)**. SSIDs, IP addresses and router
+addresses are redacted.
+
+| Node | Before — Wi-Fi 5 | After — Wi-Fi 6 |
+|---|---|---|
+| Node A | <img src="docs/images/iphone-wifi5-node-a.png" alt="Node A before: Wi-Fi 5 (802.11ac)" width="220"> | <img src="docs/images/iphone-wifi6-node-a.png" alt="Node A after: Wi-Fi 6 (802.11ax)" width="220"> |
+| Node B | <img src="docs/images/iphone-wifi5-node-b.png" alt="Node B before: Wi-Fi 5 (802.11ac)" width="220"> | <img src="docs/images/iphone-wifi6-node-b.png" alt="Node B after: Wi-Fi 6 (802.11ax)" width="220"> |
+
+The neighboring AP view after the change shows `ax` on every row. SSIDs
+and MAC addresses are redacted; the `WiFi mode` column is the point:
+
+<img src="docs/images/wifi-statistics-after.png" alt="Wi-Fi statistics after the fix: all rows show ax" width="900">
+
+---
+
 ## Requirements
 
 - Windows 10/11 (the prebuilt exe), or Python 3.8+ to run from source
